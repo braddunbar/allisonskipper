@@ -1,0 +1,10 @@
+safe: true
+title: 'Allison Skipper'
+author: 'Allison Skipper'
+description: 'Allison Skipper'
+url: 'https://allisonskipper.com'
+permalink: '/:year/:month/:day/:title'
+sass:
+  style: compressed
+plugins:
+  - jekyll-feed
