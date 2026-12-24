@@ -1,0 +1,10 @@
+@font-face {
+  font-family: 'Very Very Punk';
+  src: url(/fonts/very-very-punk.woff2) format('woff2');
+}
+
+h1 {
+  font-family: 'Very Very Punk';
+  font-size: 128px;
+  font-weight: 100;
+}
