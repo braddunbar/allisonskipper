@@ -18,16 +18,16 @@ content:
   - name: events
     label: Events
     type: collection
-    path: events.yml
+    path: _events
+    filename: '{primary}.md'
     fields:
+      - name: title
+        required: true
+        type: string
       - name: date
         type: date
         required: true
         options:
           format: yyyy-MM-dd
-      - name: title
-        required: true
-        type: string
       - name: body
-        required: true
         type: rich-text

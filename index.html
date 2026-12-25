@@ -1,3 +1,6 @@
+---
+---
+
 <!doctype html>
 <html lang='en'>
 <head>
@@ -7,5 +10,10 @@
 </head>
 <body>
   <h1>Allison Skipper</h1>
+  {% for event in site.events %}
+    <div>
+      <h2>{{ event.title }}</h2>
+    </div>
+  {% endfor %}
 </body>
 </html>

@@ -1,5 +1,2 @@
 source 'http://rubygems.org'
-gem 'bigdecimal'
-gem 'csv'
 gem 'github-pages'
-gem 'webrick'
