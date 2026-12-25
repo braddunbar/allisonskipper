@@ -13,6 +13,7 @@ layout: default
         <h2>{{ event.title }}</h2>
         <div>{{ event.date | date: "%a %B %-d %Y" }}</div>
       </header>
+      <div>{{ event.content }}</div>
     </div>
   {% endfor %}
 </main>
