@@ -10,6 +10,7 @@
 html, body {
   background-color: black;
   color: white;
+  font-family: helvetica, arial, sans-serif;
   margin: 0;
   padding: 0;
   width: 100%;
@@ -20,6 +21,10 @@ main {
   margin: 0 auto;
   max-width: 500px;
   padding: 32px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Very Very Punk';
 }
 
 .hero {
@@ -34,7 +39,6 @@ main {
 
   h1 {
     color: white;
-    font-family: 'Very Very Punk';
     font-size: 64px;
     font-weight: 100;
     margin: 0;
@@ -49,5 +53,13 @@ main {
       border-radius: 6px;
       padding: 16px;
     }
+  }
+}
+
+.event {
+  header {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
   }
 }

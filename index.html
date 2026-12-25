@@ -8,8 +8,11 @@ layout: default
 <main>
   <h1>Events</h1>
   {% for event in site.events %}
-    <div>
-      <h2>{{ event.title }}</h2>
+    <div class='event'>
+      <header>
+        <h2>{{ event.title }}</h2>
+        <div>{{ event.date | date: "%a %B %-d %Y" }}</div>
+      </header>
     </div>
   {% endfor %}
 </main>
