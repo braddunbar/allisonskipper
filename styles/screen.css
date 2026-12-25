@@ -26,10 +26,9 @@ main {
   background-image: url(/img/allison-mic.avif);
   background-size: cover;
   height: 100dvh;
-  padding: 20px;
   position: relative;
   margin: 0 auto;
-  max-height: 600px;
+  max-height: 750px;
   max-width: 500px;
   width: 100dvw;
 
@@ -39,6 +38,7 @@ main {
     font-size: 64px;
     font-weight: 100;
     margin: 0;
+    padding: 20px;
     position: absolute;
     bottom: 0;
     left: 0;
