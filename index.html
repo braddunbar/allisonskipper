@@ -1,19 +1,15 @@
 ---
+layout: default
 ---
 
-<!doctype html>
-<html lang='en'>
-<head>
-  <meta charset='utf-8'>
-  <title>Allison Skipper</title>
-  <link rel='stylesheet' href='/styles/screen.css'>
-</head>
-<body>
+<div class='hero'>
   <h1>Allison Skipper</h1>
+</div>
+<main>
+  <h1>Events</h1>
   {% for event in site.events %}
     <div>
       <h2>{{ event.title }}</h2>
     </div>
   {% endfor %}
-</body>
-</html>
+</main>

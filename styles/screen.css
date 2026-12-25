@@ -3,8 +3,43 @@
   src: url(/fonts/very-very-punk.woff2) format('woff2');
 }
 
-h1 {
-  font-family: 'Very Very Punk';
-  font-size: 128px;
-  font-weight: 100;
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background-color: black;
+  color: white;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  margin: 0 auto;
+  max-width: 400px;
+  padding: 32px;
+}
+
+.hero {
+  background-image: url(/img/allison-mic.avif);
+  background-size: cover;
+  height: 100dvh;
+  padding: 20px;
+  text-align: center;
+  width: 100dvw;
+
+  h1 {
+    background-color: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 6px;
+    color: white;
+    display: inline-block;
+    font-family: 'Very Very Punk';
+    font-size: 100px;
+    font-weight: 100;
+    margin-top: 0;
+    padding: 16px;
+  }
 }
